@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>Procédures</h1>
+
+    <h2>Relever l'adresse IP de son ordinateur</h2>
+    <ol>
+        <li>Appuyer sur les touches Windows + R.</li>
+        <li>Taper <code>cmd</code> puis appuyer sur Entrée.</li>
+        <li>Dans l'invite de commandes, taper <code>ipconfig /all</code>.</li>
+        <li>Repérer la ligne « Adresse IPv4 » et noter l'adresse.</li>
+        <li>Repérer la ligne « Adresse physique » : c'est l'adresse MAC.</li>
+    </ol>
+{% endblock %}

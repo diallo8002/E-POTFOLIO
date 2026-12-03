@@ -1,0 +1,42 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>SAE 1.03</h1>
+
+    <p>
+        Projet réalisé en binôme avec Raphaël Berger (BUT R&amp;T, IUT de Roanne).
+        Fil conducteur : contrôler les liaisons, préparer les équipements
+        et mesurer la qualité d'accès au réseau.
+    </p>
+
+    <h2>1. Audit WiFi</h2>
+    <p>
+        Nous avons mesuré la couverture du réseau eduroam avec le testeur AirCheck G2,
+        sur 33 points répartis sur 8 plans de l'IUT.
+    </p>
+    <ul>
+        <li>Signal moyen : -53,7 dBm, SNR moyen : 34,2 dB.</li>
+        <li>26 points sur 33 ont un signal supérieur ou égal à -60 dBm.</li>
+        <li>Le point le plus défavorable est le point 10 (-72 dBm, SNR de 14 dB).</li>
+    </ul>
+
+    <h2>2. Devis salle réseau G007</h2>
+    <p>
+        Nous avons préparé un devis de départ pour le matériel passif de la salle G007.
+    </p>
+    <ul>
+        <li>2 baies 24U et 7 panneaux de brassage de 24 ports (168 ports possibles).</li>
+        <li>Total des postes chiffrés : 9 681,22 € HT (matériel et main-d'œuvre estimée).</li>
+        <li>Ce montant est partiel : les prises terminales et les goulottes ne sont pas encore chiffrées.</li>
+    </ul>
+
+    <h2>3. Recette câblage cuivre G007</h2>
+    <p>
+        Nous avons contrôlé les prises réseau de la salle G007 avec le testeur Fluke Networks CableIQ.
+    </p>
+    <ul>
+        <li>8 groupes de prises contrôlés, avec des longueurs de 14,2 m à 16,3 m.</li>
+        <li>Un défaut a été trouvé sur la prise C3 : les conducteurs 1 et 2 sont inversés.</li>
+        <li>Le TP s'arrêtait au diagnostic : aucune réparation n'a été effectuée.</li>
+    </ul>
+{% endblock %}
